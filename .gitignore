@@ -1,0 +1,10 @@
+# Private credentials
+secrets.h
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Temporary files
+*.log
